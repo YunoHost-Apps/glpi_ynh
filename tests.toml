@@ -7,3 +7,4 @@ test_format = 1.0
     # -------------------------------
 
     test_upgrade_from.ab3522bccfc6251b6990fc041b53ef5fb8a8bb51.name = "Upgrade from 10.0.6~ynh1"
+    test_upgrade_from.4324e661a3051a17a0b174e083b984e8bed429ae.name = "Upgrade from 11.0.6~ynh1"
